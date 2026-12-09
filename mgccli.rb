@@ -5,21 +5,21 @@
 class Mgccli < Formula
   desc ""
   homepage "https://magalu.cloud"
-  version "0.68.0"
+  version "0.69.0"
   license "GPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.68.0/mgccli_0.68.0_darwin_amd64.tar.gz"
-      sha256 "4c8c9ab9f1bf1a59e567097589d05cfa3cc10e5526425efd6abc022af6fb071b"
+      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.69.0/mgccli_0.69.0_darwin_amd64.tar.gz"
+      sha256 "a80baeab58d5fdd4d1c4c05d828509388f5f3bc9a289369202738faabb6a7a5f"
 
       define_method(:install) do
         bin.install "mgc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.68.0/mgccli_0.68.0_darwin_arm64.tar.gz"
-      sha256 "4ba1f65b3c397617b1843b922d5ab9a12cfbac1082c9552a7ec4eb61cb99ce99"
+      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.69.0/mgccli_0.69.0_darwin_arm64.tar.gz"
+      sha256 "6121cd2191e82f4b192ce22cb80c64e24be7566b0c5d7f0745a34d9de6c634f9"
 
       define_method(:install) do
         bin.install "mgc"
@@ -29,15 +29,15 @@ class Mgccli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.68.0/mgccli_0.68.0_linux_amd64.tar.gz"
-      sha256 "451f53b9410d3e61b78a1e250e3912e42ceb105acb9631c61248b7d2691e2272"
+      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.69.0/mgccli_0.69.0_linux_amd64.tar.gz"
+      sha256 "e02b4b98afc66c294814610b489347b9b7c11fb64f1bd30ddad6572a688dc5f5"
       define_method(:install) do
         bin.install "mgc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.68.0/mgccli_0.68.0_linux_arm64.tar.gz"
-      sha256 "0806e4b9fd0852b50292227ec54739598a3c60fe5fc656d2280e451a48bb692f"
+      url "https://github.com/MagaluCloud/mgccli/releases/download/v0.69.0/mgccli_0.69.0_linux_arm64.tar.gz"
+      sha256 "669aea4ef6048b7d4d13cd45dc9221cf7974eb6895ae965d37bdfc4c287d4fe3"
       define_method(:install) do
         bin.install "mgc"
       end
